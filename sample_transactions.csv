@@ -1,0 +1,13 @@
+transaction_id,user_id,transaction_type,amount,timestamp,status
+1,u1,deposit,100.00,2026-05-27T08:00:00Z,success
+2,u1,withdrawal,50.00,2026-05-27T09:00:00Z,success
+3,u2,deposit,200.00,2026-05-27T09:05:00Z,success
+4,u1,transfer,25.00,2026-05-27T09:05:01Z,failed
+5,u1,withdrawal,45.00,2026-05-27T09:05:02Z,success
+6,u2,withdrawal,100.00,2026-05-27T09:05:03Z,failed
+6,u2,withdrawal,100.00,2026-05-27T09:05:03Z,failed
+7,u3,deposit,-10.00,2026-05-27T10:00:00Z,success
+8,u3,deposit,50.00,not-a-time,success
+9,u3,unknown,20.00,2026-05-27T11:00:00Z,success
+10,u4,deposit,1000000.00,2026-05-27T12:00:00Z,success
+11,u1,withdrawal,90000.00,2026-05-27T12:00:01Z,success
